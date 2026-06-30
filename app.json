@@ -1,25 +1,28 @@
 {
   "expo": {
-    "name": "Ecommerce",
-    "slug": "Ecommerce",
+    "name": "Vesta",
+    "slug": "vesta",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "ecommerce",
+    "scheme": "vesta",
     "userInterfaceStyle": "automatic",
+    "primaryColor": "#7c3aed",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0e0a1a"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vesta.app"
     },
     "android": {
+      "package": "com.vesta.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#7c3aed"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
